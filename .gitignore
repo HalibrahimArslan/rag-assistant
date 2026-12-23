@@ -1,0 +1,8 @@
+.env
+.venv/
+.tools/
+vector_db/
+data/*.pdf
+output.txt
+__pycache__/
+.DS_Store
